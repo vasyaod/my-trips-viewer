@@ -5,7 +5,7 @@ import { useEffect } from 'react';
 import * as nextConfig from '../../next.config'
 import * as fs from 'fs'
 import { Swiper, SwiperSlide } from 'swiper/react';
-import { Pagination, Navigation, Mousewheel } from "swiper";
+import { Pagination, Navigation, Mousewheel } from "swiper/modules";
 import Head from 'next/head'
 import { MainMenu } from '../../src/components/MainMenu.jsx'
 
@@ -115,7 +115,7 @@ const Index = ({tracks, distance, time, uphill, objects, title, description, tra
 //  let mapContainer
 
   useEffect(() => {
-    mapboxgl.accessToken = 'pk.eyJ1IjoidnZhemhlc292IiwiYSI6ImNqdHBpdnUxcTA1NXk0MXBjMTl4OHJlOWgifQ.J262J1QTtrGIlylAXKTYSQ';
+    mapboxgl.accessToken = process.env.NEXT_PUBLIC_MAPBOX_TOKEN;
     
     const allCoordinates = tracks.flatMap(t => 
       t.map(p => [p.lng, p.lat])

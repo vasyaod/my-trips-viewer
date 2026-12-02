@@ -8,7 +8,7 @@ import ReactTooltip from 'react-tooltip';
 
 import { Swiper, SwiperSlide } from 'swiper/react';
 // import required modules
-import { Pagination as Pagination1, Navigation, Lazy} from "swiper";
+import { Pagination as Pagination1, Navigation } from "swiper/modules";
 
 import { List, Range } from 'immutable'
 import Head from 'next/head'
@@ -96,7 +96,7 @@ const Index = ({siteTitle, siteDescription, index, currentPage, pages, categorie
                     navigation={true}
                     slidesPerView = {'auto'}
                     lazy={true}
-                    modules={[Pagination1, Navigation, Lazy]} 
+                    modules={[Pagination1, Navigation]} 
                     style={{position: "absolute", top: 0, left: 0, aspectRatio: "4/3", width: "100%" }} 
                   >
                     { 
